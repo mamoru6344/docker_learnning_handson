@@ -1,0 +1,56 @@
+Docker学習ハンズオン - プロジェクト構成
+=====================================
+
+📁 プロジェクト全体
+├── 📄 README.md                    - メインドキュメント
+├── 📄 QUICKSTART.md                - クイックスタートガイド
+├── 📄 SUMMARY.md                   - 学習サマリー
+│
+├── 📁 phase1-basics/               - Phase 1: 基礎編
+│   ├── 📄 README.md
+│   ├── 📁 01-hello-docker/
+│   │   └── 📄 instructions.md      - 基本コマンド（30分）
+│   ├── 📁 02-basic-dockerfile/
+│   │   └── 📄 instructions.md      - Dockerfile入門（45分）
+│   └── 📁 03-container-ops/
+│       └── 📄 instructions.md      - コンテナ操作（45分）
+│
+├── 📁 phase2-practice/             - Phase 2: 実践編
+│   ├── 📄 README.md
+│   ├── 📁 01-build-layers/
+│   │   └── 📄 instructions.md      - ビルド最適化（60分）
+│   ├── 📁 02-networking/
+│   │   └── 📄 instructions.md      - ネットワーク設定（60分）
+│   ├── 📁 03-volumes/
+│   │   └── 📄 instructions.md      - データ永続化（45分）
+│   └── 📁 04-logs/
+│       └── 📄 instructions.md      - ログ管理（30分）
+│
+├── 📁 phase3-advanced/             - Phase 3: 応用編
+│   ├── 📄 README.md
+│   ├── 📁 01-multistage-build/
+│   │   └── 📄 instructions.md      - マルチステージビルド（60分）
+│   ├── 📁 02-proxy-config/
+│   │   └── 📄 instructions.md      - Proxy設定（45分）
+│   ├── 📁 03-security/
+│   │   └── 📄 instructions.md      - セキュリティ（90分）
+│   └── 📁 04-production-ready/
+│       └── 📄 instructions.md      - 本番環境準備（90分）
+│
+└── 📁 final-project/               - 最終演習
+    ├── 📄 README.md
+    └── 📁 app/
+        └── 📄 setup-instructions.md - 実装手順（6-8時間）
+
+=====================================
+合計: 19個のMarkdownファイル
+推定学習時間: 約15-20時間
+=====================================
+
+学習の始め方:
+1. README.md を読む
+2. QUICKSTART.md でスタート
+3. phase1-basics から順に進める
+4. 各 instructions.md の手順に従う
+
+頑張ってください！ 🐳
